@@ -1,0 +1,13 @@
+whois
+email-validator
+requests
+aiodns
+pydnsbl
+geoip2
+shodan
+pandas
+python-openssl
+ipwhois
+beautifulsoup4
+aiohttp
+python-traceroute

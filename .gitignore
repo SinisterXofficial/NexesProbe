@@ -1,31 +1,34 @@
-# changes file
-*.changes
-*.chg
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
 
-# system image
-*.image
-*.img7
-*.img
+# Build artifacts
+build/
+dist/
+*.egg-info/
 
-# Pharo Smalltalk Debug log file
-PharoDebug.log
+# Environment
+.env
+.venv
+venv/
+env/
 
-# Squeak Smalltalk Debug log file
-SqueakDebug.log
+# Log and database files
+*.log
+*.db
+*.sqlite3
+GeoLite2-City.mmdb
 
-# Dolphin Smalltalk source file
-*.sml
+# NexesProbe specific
+config.py
+*.json
+!providers.json
+*.csv
+*.txt
+!requirements.txt
 
-# Dolphin Smalltalk error file
-*.errors
-
-# Monticello package cache
-/package-cache
-
-# playground cache
-/play-cache
-/play-stash
-
-# Metacello-github cache
-/github-cache
-github-*.zip
+# IDE / Editor specific
+.idea/
+.vscode/
+*.swp
